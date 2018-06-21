@@ -1,0 +1,1 @@
+In this page you will get plugin details and short code. 
